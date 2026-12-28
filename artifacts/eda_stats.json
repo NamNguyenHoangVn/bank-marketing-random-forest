@@ -1,0 +1,462 @@
+{
+  "rows": 41188,
+  "columns": 21,
+  "missing_cells": 0,
+  "duplicate_rows": 12,
+  "unknown_counts": {
+    "job": 330,
+    "marital": 80,
+    "education": 1731,
+    "default": 8597,
+    "housing": 990,
+    "loan": 990
+  },
+  "class_balance": {
+    "no": {
+      "count": 36548,
+      "share": 0.8873458288821987
+    },
+    "yes": {
+      "count": 4640,
+      "share": 0.11265417111780131
+    }
+  },
+  "feature_schema": {
+    "age": {
+      "type": "numeric",
+      "minimum": 17.0,
+      "maximum": 98.0,
+      "integer": true
+    },
+    "job": {
+      "type": "categorical",
+      "categories": [
+        "admin.",
+        "blue-collar",
+        "entrepreneur",
+        "housemaid",
+        "management",
+        "retired",
+        "self-employed",
+        "services",
+        "student",
+        "technician",
+        "unemployed",
+        "unknown"
+      ]
+    },
+    "marital": {
+      "type": "categorical",
+      "categories": [
+        "divorced",
+        "married",
+        "single",
+        "unknown"
+      ]
+    },
+    "education": {
+      "type": "categorical",
+      "categories": [
+        "basic.4y",
+        "basic.6y",
+        "basic.9y",
+        "high.school",
+        "illiterate",
+        "professional.course",
+        "university.degree",
+        "unknown"
+      ]
+    },
+    "default": {
+      "type": "categorical",
+      "categories": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    "housing": {
+      "type": "categorical",
+      "categories": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    "loan": {
+      "type": "categorical",
+      "categories": [
+        "no",
+        "unknown",
+        "yes"
+      ]
+    },
+    "contact": {
+      "type": "categorical",
+      "categories": [
+        "cellular",
+        "telephone"
+      ]
+    },
+    "month": {
+      "type": "categorical",
+      "categories": [
+        "apr",
+        "aug",
+        "dec",
+        "jul",
+        "jun",
+        "mar",
+        "may",
+        "nov",
+        "oct",
+        "sep"
+      ]
+    },
+    "day_of_week": {
+      "type": "categorical",
+      "categories": [
+        "fri",
+        "mon",
+        "thu",
+        "tue",
+        "wed"
+      ]
+    },
+    "campaign": {
+      "type": "numeric",
+      "minimum": 1.0,
+      "maximum": 56.0,
+      "integer": true
+    },
+    "pdays": {
+      "type": "numeric",
+      "minimum": 0.0,
+      "maximum": 999.0,
+      "integer": true
+    },
+    "previous": {
+      "type": "numeric",
+      "minimum": 0.0,
+      "maximum": 7.0,
+      "integer": true
+    },
+    "poutcome": {
+      "type": "categorical",
+      "categories": [
+        "failure",
+        "nonexistent",
+        "success"
+      ]
+    },
+    "emp.var.rate": {
+      "type": "numeric",
+      "minimum": -3.4,
+      "maximum": 1.4,
+      "integer": false
+    },
+    "cons.price.idx": {
+      "type": "numeric",
+      "minimum": 92.201,
+      "maximum": 94.767,
+      "integer": false
+    },
+    "cons.conf.idx": {
+      "type": "numeric",
+      "minimum": -50.8,
+      "maximum": -26.9,
+      "integer": false
+    },
+    "euribor3m": {
+      "type": "numeric",
+      "minimum": 0.634,
+      "maximum": 5.045,
+      "integer": false
+    },
+    "nr.employed": {
+      "type": "numeric",
+      "minimum": 4963.6,
+      "maximum": 5228.1,
+      "integer": false
+    }
+  },
+  "dropped_columns": [
+    "duration"
+  ],
+  "target": "y",
+  "positive_label": "yes",
+  "conversion_rates": {
+    "contact": [
+      {
+        "name": "cellular",
+        "conversions": 3853,
+        "total": 26144,
+        "conversion_rate": 0.14737607099143207
+      },
+      {
+        "name": "telephone",
+        "conversions": 787,
+        "total": 15044,
+        "conversion_rate": 0.05231321457059293
+      }
+    ],
+    "month": [
+      {
+        "name": "apr",
+        "conversions": 539,
+        "total": 2632,
+        "conversion_rate": 0.2047872340425532
+      },
+      {
+        "name": "aug",
+        "conversions": 655,
+        "total": 6178,
+        "conversion_rate": 0.1060213661379087
+      },
+      {
+        "name": "dec",
+        "conversions": 89,
+        "total": 182,
+        "conversion_rate": 0.489010989010989
+      },
+      {
+        "name": "jul",
+        "conversions": 649,
+        "total": 7174,
+        "conversion_rate": 0.09046557011430165
+      },
+      {
+        "name": "jun",
+        "conversions": 559,
+        "total": 5318,
+        "conversion_rate": 0.10511470477623167
+      },
+      {
+        "name": "mar",
+        "conversions": 276,
+        "total": 546,
+        "conversion_rate": 0.5054945054945055
+      },
+      {
+        "name": "may",
+        "conversions": 886,
+        "total": 13769,
+        "conversion_rate": 0.06434744716391895
+      },
+      {
+        "name": "nov",
+        "conversions": 416,
+        "total": 4101,
+        "conversion_rate": 0.10143867349426969
+      },
+      {
+        "name": "oct",
+        "conversions": 315,
+        "total": 718,
+        "conversion_rate": 0.4387186629526462
+      },
+      {
+        "name": "sep",
+        "conversions": 256,
+        "total": 570,
+        "conversion_rate": 0.44912280701754387
+      }
+    ],
+    "job": [
+      {
+        "name": "admin.",
+        "conversions": 1352,
+        "total": 10422,
+        "conversion_rate": 0.12972558050278257
+      },
+      {
+        "name": "blue-collar",
+        "conversions": 638,
+        "total": 9254,
+        "conversion_rate": 0.06894315971471796
+      },
+      {
+        "name": "entrepreneur",
+        "conversions": 124,
+        "total": 1456,
+        "conversion_rate": 0.08516483516483517
+      },
+      {
+        "name": "housemaid",
+        "conversions": 106,
+        "total": 1060,
+        "conversion_rate": 0.1
+      },
+      {
+        "name": "management",
+        "conversions": 328,
+        "total": 2924,
+        "conversion_rate": 0.1121751025991792
+      },
+      {
+        "name": "retired",
+        "conversions": 434,
+        "total": 1720,
+        "conversion_rate": 0.25232558139534883
+      },
+      {
+        "name": "self-employed",
+        "conversions": 149,
+        "total": 1421,
+        "conversion_rate": 0.10485573539760731
+      },
+      {
+        "name": "services",
+        "conversions": 323,
+        "total": 3969,
+        "conversion_rate": 0.08138070042831948
+      },
+      {
+        "name": "student",
+        "conversions": 275,
+        "total": 875,
+        "conversion_rate": 0.3142857142857143
+      },
+      {
+        "name": "technician",
+        "conversions": 730,
+        "total": 6743,
+        "conversion_rate": 0.10826041821147857
+      },
+      {
+        "name": "unemployed",
+        "conversions": 144,
+        "total": 1014,
+        "conversion_rate": 0.14201183431952663
+      },
+      {
+        "name": "unknown",
+        "conversions": 37,
+        "total": 330,
+        "conversion_rate": 0.11212121212121212
+      }
+    ],
+    "poutcome": [
+      {
+        "name": "failure",
+        "conversions": 605,
+        "total": 4252,
+        "conversion_rate": 0.1422859830667921
+      },
+      {
+        "name": "nonexistent",
+        "conversions": 3141,
+        "total": 35563,
+        "conversion_rate": 0.08832213255349661
+      },
+      {
+        "name": "success",
+        "conversions": 894,
+        "total": 1373,
+        "conversion_rate": 0.651128914785142
+      }
+    ]
+  },
+  "macroeconomic_conversion_rates": {
+    "euribor3m": [
+      {
+        "name": "(0.633, 1.299]",
+        "conversions": 2561,
+        "total": 8636,
+        "conversion_rate": 0.2965493283927744
+      },
+      {
+        "name": "(1.299, 4.191]",
+        "conversions": 909,
+        "total": 8430,
+        "conversion_rate": 0.10782918149466192
+      },
+      {
+        "name": "(4.191, 4.864]",
+        "conversions": 306,
+        "total": 8446,
+        "conversion_rate": 0.036230168126923985
+      },
+      {
+        "name": "(4.864, 4.962]",
+        "conversions": 469,
+        "total": 8498,
+        "conversion_rate": 0.05518945634266886
+      },
+      {
+        "name": "(4.962, 5.045]",
+        "conversions": 395,
+        "total": 7178,
+        "conversion_rate": 0.0550292560601839
+      }
+    ],
+    "nr.employed": [
+      {
+        "name": "(4963.599, 5099.1]",
+        "conversions": 3301,
+        "total": 13498,
+        "conversion_rate": 0.24455474885168174
+      },
+      {
+        "name": "(5099.1, 5191.0]",
+        "conversions": 241,
+        "total": 7773,
+        "conversion_rate": 0.031004760066898236
+      },
+      {
+        "name": "(5191.0, 5195.8]",
+        "conversions": 232,
+        "total": 3683,
+        "conversion_rate": 0.06299212598425197
+      },
+      {
+        "name": "(5195.8, 5228.1]",
+        "conversions": 866,
+        "total": 16234,
+        "conversion_rate": 0.05334483183442158
+      }
+    ]
+  },
+  "top_feature_importances": [
+    {
+      "feature": "euribor3m",
+      "importance": 0.16738850436573544
+    },
+    {
+      "feature": "nr.employed",
+      "importance": 0.10676968071463218
+    },
+    {
+      "feature": "emp.var.rate",
+      "importance": 0.09042690277101736
+    },
+    {
+      "feature": "cons.conf.idx",
+      "importance": 0.06061179895166725
+    },
+    {
+      "feature": "age",
+      "importance": 0.05858777812673767
+    },
+    {
+      "feature": "cons.price.idx",
+      "importance": 0.047232816138138324
+    },
+    {
+      "feature": "pdays",
+      "importance": 0.03571570468541986
+    },
+    {
+      "feature": "campaign",
+      "importance": 0.032281070150759025
+    },
+    {
+      "feature": "poutcome_success",
+      "importance": 0.029094086430189157
+    },
+    {
+      "feature": "month_may",
+      "importance": 0.026156526464155495
+    }
+  ]
+}

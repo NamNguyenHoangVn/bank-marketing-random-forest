@@ -1,0 +1,75 @@
+{
+  "random_baseline": 0.11264870114105366,
+  "deciles": [
+    {
+      "decile": 1,
+      "population_fraction": 0.1,
+      "precision": 0.5533980582524272,
+      "cumulative_gain": 0.49137931034482757,
+      "lift": 4.912600435219283
+    },
+    {
+      "decile": 2,
+      "population_fraction": 0.2,
+      "precision": 0.3725728155339806,
+      "cumulative_gain": 0.6616379310344828,
+      "lift": 3.3073866965182455
+    },
+    {
+      "decile": 3,
+      "population_fraction": 0.3,
+      "precision": 0.27548543689320387,
+      "cumulative_gain": 0.7338362068965517,
+      "lift": 2.445526971041178
+    },
+    {
+      "decile": 4,
+      "population_fraction": 0.4,
+      "precision": 0.220873786407767,
+      "cumulative_gain": 0.7844827586206896,
+      "lift": 1.960730875460328
+    },
+    {
+      "decile": 5,
+      "population_fraction": 0.5,
+      "precision": 0.1886380189366351,
+      "cumulative_gain": 0.8372844827586207,
+      "lift": 1.674568965517241
+    },
+    {
+      "decile": 6,
+      "population_fraction": 0.6,
+      "precision": 0.1658911592150516,
+      "cumulative_gain": 0.8836206896551724,
+      "lift": 1.4726415620836153
+    },
+    {
+      "decile": 7,
+      "population_fraction": 0.7,
+      "precision": 0.14721692387723254,
+      "cumulative_gain": 0.9148706896551724,
+      "lift": 1.3068674772636224
+    },
+    {
+      "decile": 8,
+      "population_fraction": 0.8,
+      "precision": 0.13290851160673645,
+      "cumulative_gain": 0.9439655172413793,
+      "lift": 1.179849481267559
+    },
+    {
+      "decile": 9,
+      "population_fraction": 0.9,
+      "precision": 0.12151045178691841,
+      "cumulative_gain": 0.9709051724137931,
+      "lift": 1.0786671355825797
+    },
+    {
+      "decile": 10,
+      "population_fraction": 1.0,
+      "precision": 0.11264870114105366,
+      "cumulative_gain": 1.0,
+      "lift": 1.0
+    }
+  ]
+}

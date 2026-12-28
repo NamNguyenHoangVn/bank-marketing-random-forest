@@ -1,0 +1,336 @@
+{
+  "project": "Bank Marketing Telesales Ranking (TT-03-Random-Forest)",
+  "source": "UCI Bank Marketing, bank-additional-full.csv",
+  "target": "y",
+  "positive_label": "yes",
+  "duration_dropped": true,
+  "dropped_columns": [
+    "duration"
+  ],
+  "features": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "train_rows": 32950,
+  "test_rows": 8238,
+  "validation": {
+    "rows": 41188,
+    "columns": 21,
+    "missing_cells": 0,
+    "duplicate_rows": 12,
+    "unknown_counts": {
+      "job": 330,
+      "marital": 80,
+      "education": 1731,
+      "default": 8597,
+      "housing": 990,
+      "loan": 990
+    },
+    "class_balance": {
+      "no": {
+        "count": 36548,
+        "share": 0.8873458288821987
+      },
+      "yes": {
+        "count": 4640,
+        "share": 0.11265417111780131
+      }
+    },
+    "feature_schema": {
+      "age": {
+        "type": "numeric",
+        "minimum": 17.0,
+        "maximum": 98.0,
+        "integer": true
+      },
+      "job": {
+        "type": "categorical",
+        "categories": [
+          "admin.",
+          "blue-collar",
+          "entrepreneur",
+          "housemaid",
+          "management",
+          "retired",
+          "self-employed",
+          "services",
+          "student",
+          "technician",
+          "unemployed",
+          "unknown"
+        ]
+      },
+      "marital": {
+        "type": "categorical",
+        "categories": [
+          "divorced",
+          "married",
+          "single",
+          "unknown"
+        ]
+      },
+      "education": {
+        "type": "categorical",
+        "categories": [
+          "basic.4y",
+          "basic.6y",
+          "basic.9y",
+          "high.school",
+          "illiterate",
+          "professional.course",
+          "university.degree",
+          "unknown"
+        ]
+      },
+      "default": {
+        "type": "categorical",
+        "categories": [
+          "no",
+          "unknown",
+          "yes"
+        ]
+      },
+      "housing": {
+        "type": "categorical",
+        "categories": [
+          "no",
+          "unknown",
+          "yes"
+        ]
+      },
+      "loan": {
+        "type": "categorical",
+        "categories": [
+          "no",
+          "unknown",
+          "yes"
+        ]
+      },
+      "contact": {
+        "type": "categorical",
+        "categories": [
+          "cellular",
+          "telephone"
+        ]
+      },
+      "month": {
+        "type": "categorical",
+        "categories": [
+          "apr",
+          "aug",
+          "dec",
+          "jul",
+          "jun",
+          "mar",
+          "may",
+          "nov",
+          "oct",
+          "sep"
+        ]
+      },
+      "day_of_week": {
+        "type": "categorical",
+        "categories": [
+          "fri",
+          "mon",
+          "thu",
+          "tue",
+          "wed"
+        ]
+      },
+      "campaign": {
+        "type": "numeric",
+        "minimum": 1.0,
+        "maximum": 56.0,
+        "integer": true
+      },
+      "pdays": {
+        "type": "numeric",
+        "minimum": 0.0,
+        "maximum": 999.0,
+        "integer": true
+      },
+      "previous": {
+        "type": "numeric",
+        "minimum": 0.0,
+        "maximum": 7.0,
+        "integer": true
+      },
+      "poutcome": {
+        "type": "categorical",
+        "categories": [
+          "failure",
+          "nonexistent",
+          "success"
+        ]
+      },
+      "emp.var.rate": {
+        "type": "numeric",
+        "minimum": -3.4,
+        "maximum": 1.4,
+        "integer": false
+      },
+      "cons.price.idx": {
+        "type": "numeric",
+        "minimum": 92.201,
+        "maximum": 94.767,
+        "integer": false
+      },
+      "cons.conf.idx": {
+        "type": "numeric",
+        "minimum": -50.8,
+        "maximum": -26.9,
+        "integer": false
+      },
+      "euribor3m": {
+        "type": "numeric",
+        "minimum": 0.634,
+        "maximum": 5.045,
+        "integer": false
+      },
+      "nr.employed": {
+        "type": "numeric",
+        "minimum": 4963.6,
+        "maximum": 5228.1,
+        "integer": false
+      }
+    },
+    "dropped_columns": [
+      "duration"
+    ]
+  },
+  "cv": {
+    "strategy": "StratifiedKFold",
+    "folds": 5,
+    "random_state": 42
+  },
+  "benchmark_cv_5fold": [
+    {
+      "model": "Dummy",
+      "roc_auc": 0.5,
+      "average_precision": 0.11265553869499241,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.788928041204229,
+      "average_precision": 0.4492913498711837,
+      "f1": 0.3385692537567596,
+      "precision": 0.6574188617188927,
+      "recall": 0.22818289661277041
+    },
+    {
+      "model": "Decision Tree",
+      "roc_auc": 0.6206327790683552,
+      "average_precision": 0.17899457548533287,
+      "f1": 0.31960323234156524,
+      "precision": 0.30659137230217065,
+      "recall": 0.33404533961175825
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.770662969530622,
+      "average_precision": 0.4091935049684892,
+      "f1": 0.3668578024890382,
+      "precision": 0.5433127617706982,
+      "recall": 0.2774771179707821
+    }
+  ],
+  "best_params": {
+    "n_estimators": 120,
+    "min_samples_leaf": 5,
+    "max_depth": 15,
+    "class_weight": "balanced_subsample"
+  },
+  "cv_best_average_precision": 0.465610109494245,
+  "test_metrics": {
+    "roc_auc": 0.8130654010802397,
+    "pr_auc": 0.4937010299291838,
+    "f1": 0.522635589421784,
+    "recall": 0.6282327586206896,
+    "precision": 0.4474290099769762,
+    "precision_at_top12_pct": 0.5154845154845155,
+    "lift_at_top12_pct": 4.576036032932584,
+    "top_k": 1001,
+    "top_fraction": 0.12139458094590658,
+    "confusion_matrix": [
+      [
+        6590,
+        720
+      ],
+      [
+        345,
+        583
+      ]
+    ]
+  },
+  "priority_threshold": 0.6537492108176504,
+  "ranking": {
+    "reference_population": 41188,
+    "call_capacity": 5000,
+    "fraction": 0.12139458094590658,
+    "metric_label": "Precision@Top12%"
+  },
+  "top_feature_importances": [
+    {
+      "feature": "euribor3m",
+      "importance": 0.16738850436573544
+    },
+    {
+      "feature": "nr.employed",
+      "importance": 0.10676968071463218
+    },
+    {
+      "feature": "emp.var.rate",
+      "importance": 0.09042690277101736
+    },
+    {
+      "feature": "cons.conf.idx",
+      "importance": 0.06061179895166725
+    },
+    {
+      "feature": "age",
+      "importance": 0.05858777812673767
+    },
+    {
+      "feature": "cons.price.idx",
+      "importance": 0.047232816138138324
+    },
+    {
+      "feature": "pdays",
+      "importance": 0.03571570468541986
+    },
+    {
+      "feature": "campaign",
+      "importance": 0.032281070150759025
+    },
+    {
+      "feature": "poutcome_success",
+      "importance": 0.029094086430189157
+    },
+    {
+      "feature": "month_may",
+      "importance": 0.026156526464155495
+    }
+  ],
+  "dataset_license": "CC BY 4.0"
+}
